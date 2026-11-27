@@ -1,0 +1,20 @@
+{
+  "skill": "short-video-master",
+  "test_cases": [
+    {
+      "name": "code_animation",
+      "input": "Làm video VS Code typing một function React",
+      "assertions": ["có hooks", "có prompt dark theme", "có script beat"]
+    },
+    {
+      "name": "product_demo",
+      "input": "Video short giới thiệu app quản lý task",
+      "assertions": ["có 5 hooks", "có visual direction", "có CTA"]
+    },
+    {
+      "name": "educational",
+      "input": "Giải thích 1 concept lập trình trong 20s",
+      "assertions": ["chọn archetype educational", "có path code hoặc AI"]
+    }
+  ]
+}

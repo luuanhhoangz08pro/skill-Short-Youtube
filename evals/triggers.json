@@ -1,0 +1,10 @@
+{
+  "skill": "short-video-master",
+  "test_cases": [
+    {"input": "làm video tiktok code animation", "should_trigger": true},
+    {"input": "tạo short video giới thiệu sản phẩm", "should_trigger": true},
+    {"input": "viết script reels", "should_trigger": true},
+    {"input": "sửa bug trong code", "should_trigger": false},
+    {"input": "dịch văn bản", "should_trigger": false}
+  ]
+}
